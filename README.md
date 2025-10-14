@@ -1,52 +1,31 @@
-# 📚 Bookémon-Go
+# AR Learner - Android Jetpack Compose
 
-> Gotta Read 'Em All!
+Welcome to the **AR Learner** app! This is a beginner-friendly Augmented Reality (AR) learning application developed with Jetpack Compose for Android, utilizing **SceneView** and **ARCore**. The app offers an engaging way to learn alphabets through 3D models and a fun quiz game.
 
-Bookémon-Go is a college educational game where students explore the campus to find and "catch" Bookémons. Each Bookémon is a digital copy of a real textbook or academic paper, disguised as a fun character. To acquire it, you must complete a simple task or quiz.
+[![Watch the Tutorial on YouTube](https://img.shields.io/badge/Watch%20on-YouTube-red)](https://www.youtube.com/watch?v=1whLL4XJlh4)
 
----
+## Features
 
-### ✨ Core Features
+- **Alphabet-Based Objects**: View 3D models representing different alphabets, helping users to visually connect objects with letters.
+- **Quiz Mode**: Test your knowledge in a quiz where a 3D model is displayed on a plane, and the user has to select the correct starting alphabet from multiple options.
 
--   **Live Geolocation:** See your real-time position on a custom map of your college campus.
--   **Discover & Catch:** Find Bookémons at key locations and complete challenges to catch them.
--   **Context-Aware Spawning:** Bookémons are smart! Find mechanical engineering books near the ME building, computer science books in the CS labs, and so on.
--   **The Bookédex:** Your personal library where all caught books are stored and can be read anytime.
+## Prerequisites
 
----
+- Android Studio Arctic Fox or later
+- ARCore-supported device
+- ARCore SDK
+- SceneView Library
 
+## Getting Started
 
-### 🛠️ Tech Stack
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/furqanullah717/ARLearner-Compose.git
+   cd ARLearner-Compose
+2. **Open in Android Studio**.
+3. **Configure Firebase**: Connect the app to Firebase to set up Authentication and Firestore.
+4. **Build and Run** the app on an Android device or emulator.
 
--   **Language:** unknown for now
--   **Architecture:** unknown for now
--   **UI:** XML & unknown for now
--   **Location:** unknown for now
--   **Database:** unknown for now
--   **Async:** unknown for now
+## Stay Connected
 
----
-
-### ⚙️ How to Run This Project
-
-This project is now even simpler to set up!
-
-1.  **Clone the repository:**
-    ```sh
-    https://github.com/Chouhan705/Book-mon-GO.git
-    ```
-
-2.  **Open in Android Studio:**
-    -   Open the project in Android Studio, let it sync, and run it on an emulator or a physical device.
-    -   **Important:** Make sure to grant location permissions to the app when prompted.
-
----
-
-### 👨‍💻 Our Team
-
-This project is proudly developed by:
-
--   **Aditya Chouhan** ([@aditya-chouhan-github](https://github.com/your-username))
--   **Aditya Sharma** ([@aditya-sharma-github](https://github.com/your-username))
--   **Anurag Dubey** ([@anurag-dubey-github](https://github.com/your-username))
--   **Aniket Yadav** ([@aniket-yadav-github](https://github.com/your-username))
+Follow along for more Android tutorials every week!
